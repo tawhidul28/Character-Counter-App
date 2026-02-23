@@ -32,7 +32,6 @@ body{
     width: 245px;
     display: flex;
     align-items: center;
-    /* color: #E4E4EF; */
     font-size: 24px;
     font-family: "DM Sans", sans-serif;
     font-weight: 600;
@@ -465,6 +464,4 @@ label{
         width: 45px;
     }
   } 
-
-
 
