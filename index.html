@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <div class="mainFrame">
+      <div class="navber">
+        <div class="logoBox">
+          <img src="image/Logo.png" alt="logo" id="logo" />
+          <span>Character Counter</span>
+        </div>
+        <div class="themeBox">
+          <img src="image/dark.png" alt="img" id="themeImg" />
+        </div>
+      </div>
+
+      <div class="headingBox">
+        <div class="heading">Analyze your text in real-time.</div>
+      </div>
+
+      <div class="mainContainer">
+        <div class="inputContainer">
+          <textarea
+            name=""
+            id="inputBox"
+            placeholder="Start typing here… (or paste your text)"
+          ></textarea>
+        </div>
+        <div class="alert">
+          <img src="image/info-circle.png" alt="" />
+          <span id="alertText"
+            >Limit reached! Your text exceeds 300 characters.</span
+          >
+        </div>
+        <div class="optionContainer">
+          <div class="spaceAndLimitContainer">
+            <div class="excludeSpace">
+              <input type="checkbox" name="excludeSpace" id="excludeSpace" />
+              <label for="excludeSpace">Exclude Space</label>
+            </div>
+            <div class="charLimit">
+              <input type="checkbox" name="" id="charLimit" />
+              <label for="charLimit">Set Character Limit</label>
+              <input type="number" name="" id="limitBox" class="no-arrow" />
+            </div>
+          </div>
+          <div class="readingTime">Approx. reading time: 0 minute</div>
+        </div>
+      </div>
+      <div class="mainCountContainer">
+        <div class="firstContainer">
+          <span class="count-number" id="charCount">00</span>
+          <span class="count-text">Total Characters</span>
+        </div>
+        <div class="secondContainer">
+          <span class="count-number" id="wordCount">00</span>
+          <span class="count-text">Word Count</span>
+        </div>
+        <div class="thirdContainer">
+          <span class="count-number" id="SenteceCount">00</span>
+          <span class="count-text">Sentence Count</span>
+        </div>
+      </div>
+      <div class="density-con">
+        <div class="letterDensity">
+          <div id="density-title">Letter Density</div>
+          <div class="text">
+            No characters found. Start typing to see letter density.
+          </div>
+        </div>
+        <div class="listContainer">
+          <!-- js file added list -->
+        </div>
+      </div>
+      <div class="more">
+        <div id="seeMore">
+          <span id="smText">See More</span>
+          <i id="upDownIcon" class="fa-solid fa-angle-down"></i>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
